@@ -58,8 +58,8 @@ def launch_setup(context: LaunchContext, *args: Any, **kwargs: Any) -> list[Acti
     coug_control_launch_dir = os.path.join(coug_control_dir, "launch")
     coug_description_dir = get_package_share_directory("coug_description")
     coug_description_launch_dir = os.path.join(coug_description_dir, "launch")
-    coug_fg_dir = get_package_share_directory("coug_fg")
-    coug_fg_launch_dir = os.path.join(coug_fg_dir, "launch")
+    beam_dio_dir = get_package_share_directory("beam_dio")
+    beam_dio_launch_dir = os.path.join(beam_dio_dir, "launch")
     coug_helm_dir = get_package_share_directory("coug_helm")
     coug_helm_launch_dir = os.path.join(coug_helm_dir, "launch")
 
@@ -144,7 +144,7 @@ def launch_setup(context: LaunchContext, *args: Any, **kwargs: Any) -> list[Acti
                 ),
                 IncludeLaunchDescription(
                     PythonLaunchDescriptionSource(
-                        os.path.join(coug_fg_launch_dir, "coug_fg_dual_ekf.launch.py")
+                        os.path.join(beam_dio_launch_dir, "beam_dio_dual_ekf.launch.py")
                     ),
                     launch_arguments={
                         "use_sim_time": use_sim_time,
@@ -157,7 +157,7 @@ def launch_setup(context: LaunchContext, *args: Any, **kwargs: Any) -> list[Acti
                 ),
                 IncludeLaunchDescription(
                     PythonLaunchDescriptionSource(
-                        os.path.join(coug_fg_launch_dir, "coug_fg_mavros_ekf.launch.py")
+                        os.path.join(beam_dio_launch_dir, "beam_dio_mavros_ekf.launch.py")
                     ),
                     launch_arguments={
                         "use_sim_time": use_sim_time,
@@ -170,7 +170,7 @@ def launch_setup(context: LaunchContext, *args: Any, **kwargs: Any) -> list[Acti
                 ),
                 IncludeLaunchDescription(
                     PythonLaunchDescriptionSource(
-                        os.path.join(coug_fg_launch_dir, "coug_fg_dvl_ekf.launch.py")
+                        os.path.join(beam_dio_launch_dir, "beam_dio_dvl_ekf.launch.py")
                     ),
                     launch_arguments={
                         "use_sim_time": use_sim_time,
@@ -183,7 +183,7 @@ def launch_setup(context: LaunchContext, *args: Any, **kwargs: Any) -> list[Acti
                 ),
                 IncludeLaunchDescription(
                     PythonLaunchDescriptionSource(
-                        os.path.join(coug_fg_launch_dir, "coug_fg.launch.py")
+                        os.path.join(beam_dio_launch_dir, "beam_dio.launch.py")
                     ),
                     launch_arguments={
                         "use_sim_time": use_sim_time,

@@ -3,7 +3,7 @@
     ros__parameters:
       urdf_file: "couguv.urdf.xacro"
 
-  coug_fg_base_launch:
+  beam_dio_base_launch:
     ros__parameters:
       gps_topic: "/fix"
 

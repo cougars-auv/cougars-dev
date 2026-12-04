@@ -1,5 +1,5 @@
 /**:
-  coug_fg_base_launch:
+  beam_dio_base_launch:
     ros__parameters:
       gps_topic: "gps/fix"
 

@@ -119,8 +119,8 @@ def launch_setup(context: LaunchContext, *args: Any, **kwargs: Any) -> list[Acti
 
     coug_comms_dir = get_package_share_directory("coug_comms")
     coug_comms_launch_dir = os.path.join(coug_comms_dir, "launch")
-    coug_fg_dir = get_package_share_directory("coug_fg")
-    coug_fg_launch_dir = os.path.join(coug_fg_dir, "launch")
+    beam_dio_dir = get_package_share_directory("beam_dio")
+    beam_dio_launch_dir = os.path.join(beam_dio_dir, "launch")
     coug_mapviz_dir = get_package_share_directory("coug_mapviz")
     coug_mapviz_launch_dir = os.path.join(coug_mapviz_dir, "launch")
     coug_rqt_dir = get_package_share_directory("coug_rqt")
@@ -148,7 +148,7 @@ def launch_setup(context: LaunchContext, *args: Any, **kwargs: Any) -> list[Acti
                 ),
                 IncludeLaunchDescription(
                     PythonLaunchDescriptionSource(
-                        os.path.join(coug_fg_launch_dir, "coug_fg_base.launch.py")
+                        os.path.join(beam_dio_launch_dir, "beam_dio_base.launch.py")
                     ),
                     launch_arguments={
                         "use_sim_time": use_sim_time,

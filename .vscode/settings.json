@@ -30,7 +30,7 @@
   "python.analysis.typeCheckingMode": "off",
   "python.analysis.extraPaths": [
     "${workspaceFolder}/install",
-    "${workspaceFolder}/src/coug_fg/scripts",
+    "${workspaceFolder}/src/beam_dio/scripts",
     "/opt/ros/jazzy/lib/python3.12/site-packages"
   ],
   "[c]": {
