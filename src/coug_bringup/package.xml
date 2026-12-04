@@ -11,7 +11,7 @@
   <exec_depend>coug_comms</exec_depend>
   <exec_depend>coug_control</exec_depend>
   <exec_depend>coug_description</exec_depend>
-  <exec_depend>coug_fg</exec_depend>
+  <exec_depend>beam_dio</exec_depend>
   <exec_depend>coug_helm</exec_depend>
   <exec_depend>coug_interfaces</exec_depend>
   <exec_depend>diagnostic_msgs</exec_depend>

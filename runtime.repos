@@ -11,9 +11,9 @@ repositories:
     type: git
     url: git@github.com:cougars-auv/coug_description.git
     version: main
-  coug_fg:
+  beam_dio:
     type: git
-    url: git@github.com:cougars-auv/coug_fg.git
+    url: git@github.com:cougars-auv/beam_dio.git
     version: main
   coug_helm:
     type: git
